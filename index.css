@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    ;
+}
+
+body {
+    background: linear-gradient(to right, black, #12143e, black);
+    color: whitesmoke;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    min-height: 100vh;
+    line-height: 1.5;
+    border-radius: 2rem;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.body::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-radius: 2rem;
+}
+
+nav {
+    background: linear-gradient(to right, #12143e, rgba(0, 0, 0, 0.5), #12143e);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 4rem;
+    width: 100%;
+    border-radius: 0.4rem;
+}
+
+nav ul {
+    display: flex;
+    /* flex-wrap: wrap; */
+    font-size: 0.85rem;
+}
+
+ul li {
+    list-style: none;
+    margin: 0 1rem;
+    transition: all 0.3s ease;
+}
+
+a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+ul li a:hover {
+    color: rgb(153, 153, 226);
+    font-size: 1.2rem;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20vh 0;
+}
+
+.firstSection>div {
+    width: 30%;
+}
+
+.leftSection {
+    font-size: 3rem;
+    text-align: center;
+}
+
+.purple {
+    color: rgb(170, 107, 228);
+    font-size: 3.5rem;
+}
+
+#element {
+    color: rgb(170, 107, 228);
+}
+
+.leftSection .buttons button {
+    padding: 1rem 1rem;
+    background-color: rgb(18, 18, 62);
+    color: whitesmoke;
+    border: 0.15rem solid rgb(0, 0, 0);
+    border-radius: 5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 4px 4px 10px 0px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+
+}
+
+.leftSection .buttons button:hover {
+    font-size: 1.1rem;
+}
+
+.rightSection img {
+    position: absolute;
+    bottom: 70rem;
+    width: 25vw;
+    height: 60vh;
+    border-radius: 30rem;
+    border: 0.20rem solid rgb(0, 0, 0);
+    box-shadow: 4px 4px 10px 0px rgba(0, 0, 0, 0.5);
+}
+
+main hr {
+    border: 0;
+    background: #069efce1;
+    height: 0.07rem;
+    margin: 2rem 1rem;
+}
+
+.secondSection {
+    max-width: 80vw;
+    height: 80vh;
+    margin: auto;
+}
+
+.text-gray {
+    color: gray;
+    font-size: 1.1rem;
+}
+
+.secondSection h2 {
+    font-size: 2rem;
+    margin: 1rem 0 1rem 0;
+}
+
+.secondSection .box {
+    display: flex;
+    flex-wrap: wrap;
+    background: whitesmoke;
+    width: 80vw;
+    height: 0.125rem;
+    margin: 3.5rem 0;
+}
+
+.secondSection .vertical {
+    height: 6rem;
+    width: 0.07rem;
+    background: whitesmoke;
+    margin: 0 10.3rem;
+}
+
+.image-top1 {
+    width: 1.5rem;
+    height: 3rem;
+    object-fit: contain;
+    position: relative;
+    top: -2.5rem;
+    left: -0.8rem;
+}
+
+.image-top2 {
+    width: 2rem;
+    height: 3.5rem;
+    object-fit: contain;
+    position: relative;
+    top: -2.5rem;
+    left: -1rem;
+}
+
+.image-top3 {
+    width: 1.8rem;
+    height: 5.4rem;
+    object-fit: contain;
+    position: relative;
+    top: -4.2rem;
+    left: -0.8rem;
+}
+
+.image-top4 {
+    width: 2rem;
+    height: 3rem;
+    object-fit: contain;
+    position: relative;
+    top: -2.3rem;
+    left: -1.2rem;
+}
+
+.vertical-title {
+    position: relative;
+    top: 2.5rem;
+    width: 10rem;
+    font-size: 1.1rem;
+}
+
+.vertical-title2 {
+    position: relative;
+    width: 10rem;
+    font-size: 1.1rem;
+}
+
+.vertical-title3 {
+    position: relative;
+    top: 0.5rem;
+    width: 10rem;
+    font-size: 1.1rem;
+}
+
+.vertical-content {
+    position: relative;
+    top: 3rem;
+    color: gray;
+    width: 10rem;
+    font-size: 0.8rem;
+}
+
+.vertical-content2 {
+    position: relative;
+    top: 0.3rem;
+    color: gray;
+    width: 10rem;
+    font-size: 0.8rem;
+}
+
+.vertical-content3 {
+    position: relative;
+    top: 1rem;
+    color: gray;
+    width: 10rem;
+    font-size: 0.8rem;
+}
+
+footer {
+    background-color: #0e0e1a;
+}
+
+.footer {
+    display: flex;
+    padding: 2rem 7rem;
+    justify-content: space-evenly;
+}
+
+.footer>div {
+    width: 14rem;
+}
+
+.footer .footer-left {
+    font-size: 1.3rem;
+    text-align: center;
+    color: gray;
+}
+
+.footer .footer-right li,
+.footer .footer-center li {
+    padding: 0.4rem;
+}
+
+footer .footer-bottom {
+    text-align: center;
+    color: gray;
+    padding: 0.75rem 0;
+}
+
+@media screen and (max-width: 1000px) {
+    .firstSection {
+        flex-direction: column;
+        align-items: center;
+        margin: 5vh 0;
+    }
+
+    .firstSection > div {
+        width: 90%;
+        text-align: center;
+    }
+
+    .rightSection img {
+        position: relative;
+        bottom: 0;
+        width: 80vw;
+        height: 50vh;
+        margin-top: 2rem;
+    }
+
+    .left {
+        font-size: 1.2rem;
+    }
+
+    .right {
+        margin-left: 2rem;
+        display: flex;
+        flex-wrap: wrap; /* ✅ corrected from 'text-wrap' which is invalid */
+    }
+
+    .image-top1,
+    .image-top2,
+    .image-top3,
+    .image-top4 {
+        width: 1.5rem;
+        margin: 2rem 1rem;
+        left: -2rem;
+    }
+
+    .vertical-title {
+        top: 1.5rem;
+        font-size: 1rem;
+        width: 8rem;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .left {
+        font-size: 1rem;
+    }
+
+    .right {
+        margin-left: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .firstSection {
+        flex-direction: column;
+        align-items: center;
+        margin: 5vh 0;
+    }
+
+    .firstSection > div {
+        width: 95%;
+        text-align: center;
+    }
+
+    .rightSection img {
+        position: relative;
+        bottom: 0;
+        width: 85vw;
+        height: 50vh;
+        margin-top: 2rem;
+    }
+
+    .image-top1,
+    .image-top2,
+    .image-top3,
+    .image-top4 {
+        width: 1.5rem;
+        height: auto;
+        margin: 2rem 1rem;
+        left: -2.5rem;
+    }
+
+    .vertical-title {
+        top: 1rem;
+        font-size: 0.9rem;
+        width: 7rem;
+        text-align: center;
+    }
+}
